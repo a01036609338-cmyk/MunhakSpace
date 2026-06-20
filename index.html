@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>온문학 - 대학생 튜터 매칭 및 문학 과제 첨삭 플랫폼</title>
+    <meta name="description" content="신뢰도 높은 대학생 국어 문학 튜터 매칭과 1:1 비대면 과제 첨삭 서비스">
+    <!-- Pretendard Font -->
+    <link rel="stylesheet" as="style" crossorigin href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.8/dist/web/static/pretendard.css" />
+    <!-- Google Fonts - Playfair Display & Inter -->
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400..900;1,400..900&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <!-- FontAwesome for Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- App Container -->
+    <div id="app">
+        <!-- Views will be dynamically injected here by app.js -->
+    </div>
+    
+    <!-- Toast Notification for web push simulator -->
+    <div id="toast" class="toast-container hidden">
+        <div class="toast-content" onclick="onToastClick()">
+            <i class="fa-solid fa-bell toast-icon"></i>
+            <div class="toast-text">
+                <div class="toast-title" id="toastTitle">새로운 알림</div>
+                <div class="toast-body" id="toastBody">알림 내용이 표시됩니다.</div>
+            </div>
+            <button class="toast-close" onclick="event.stopPropagation(); hideToast();">&times;</button>
+        </div>
+    </div>
+
+    <script src="app.js"></script>
+</body>
+</html>
